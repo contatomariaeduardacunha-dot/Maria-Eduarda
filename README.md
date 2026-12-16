@@ -8,4 +8,5 @@ HTML
 <br>
 CSS
 <br>
-[![duda stats](https://github-stats-extended.vercel.app/api?username=Maria Eduarda)](https://github.com/stats-organization/github-stats-extended)
+ [![duda stats](https://github-stats-extended.vercel.app/api?username=MariaEduarda)](https://github.com/stats-organization/github-stats-extended)
+ [![Top_Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MariaEduarda)](https://github.com/anuraghazra/github-readme-stats)
